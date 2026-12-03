@@ -3,16 +3,15 @@ prog="bvrgobv"
 seq = "roygbv"
 
 step = 0
+print(seq)
 for each in prog:
     print(each)
-    move = seq[:seq.index(each)]
+    move = seq[:seq.index(each)+1]
     print(len(move))
-    leftover = seq[seq.index(each):]
+    leftover = seq[seq.index(each)+1:]
     seq = leftover + move
     print(seq)
-    step+=len(move)
+    step+=(len(move))
     
-
-
 print(step)
 
